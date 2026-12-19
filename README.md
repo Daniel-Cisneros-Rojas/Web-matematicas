@@ -2,9 +2,15 @@
 
 Plataforma web de aprendizaje adaptativo basada en una máquina de estados determinista. El backend valida las respuestas y conserva el progreso en SQLite; el frontend solo presenta el paso actual y envía el identificador de la opción elegida.
 
-<img width="1251" height="865" alt="image" src="https://github.com/user-attachments/assets/f9765cbb-1e27-4141-b201-0f87a5ea0696" />
+# Actividades por tema con refuerzo y teoria 
 
-<img width="1251" height="865" alt="image" src="https://github.com/user-attachments/assets/0b15dea3-3402-4537-814f-5599ccc4bf94" />
+<img width="1151" height="815" alt="image" src="https://github.com/user-attachments/assets/f9765cbb-1e27-4141-b201-0f87a5ea0696" />
+
+# Dashboard Administrativo
+
+Permite monitorear progreso de estudiantes en sus actividades e identificar temas problematicos.
+
+<img width="1151" height="815" alt="image" src="https://github.com/user-attachments/assets/0b15dea3-3402-4537-814f-5599ccc4bf94" />
 
 
 ## Ejecutar con Docker
